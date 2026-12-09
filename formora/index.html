@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORMORA — From imagination to reality</title>
+<meta name="description" content="FORMORA, plateforme intelligente qui accompagne l'aménagement d'un espace : conversation, moodboard, deux simulations, puis produits, magasins et professionnels près de chez vous.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="FORMORA, accueil"><span class="mk-form">FORM</span><span class="mk-aura">ORA</span></a>
+  <nav aria-label="Sections">
+    <a href="#probleme">Problème</a><a href="#demo">Démo</a><a href="#etapes">7 étapes</a><a href="#architecture">Architecture</a><a href="#marketing">Marketing</a><a href="#ethique">Éthique</a>
+  </nav>
+  <a class="btn btn-ink sm" href="#demo">Essayer</a>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-txt">
+    <p class="kicker mono">Projet Marketing Digital &amp; IA · ESSECT 2026</p>
+    <h1>From imagination<br><em>to reality.</em></h1>
+    <p class="lead">FORMORA accompagne particuliers et professionnels de la première idée jusqu'aux bons <b>produits</b>, aux <b>magasins</b> et aux <b>artisans</b> près de chez eux. On commence par une conversation, on valide une ambiance, on compare deux simulations, puis on repart avec un dossier pour passer aux travaux.</p>
+    <div class="hero-cta">
+      <a class="btn btn-ink" href="#demo">Lancer la démo</a>
+      <a class="btn btn-line" href="#etapes">Les 7 étapes du projet</a>
+    </div>
+    <dl class="name-split">
+      <div><dt class="mono">FORM</dt><dd>la structure, l'organisation de l'espace</dd></div>
+      <div><dt class="mono aura-txt">AURA</dt><dd>l'ambiance, l'identité, le caractère du lieu</dd></div>
+    </dl>
+  </div>
+  <figure class="reveal" id="reveal" aria-label="Glissez pour passer du croquis au rendu">
+    <div class="reveal-real" id="revealReal"></div>
+    <div class="reveal-plan" id="revealPlan"></div>
+    <div class="reveal-handle" id="revealHandle" role="slider" tabindex="0" aria-label="Comparer croquis et rendu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55"><span>⟷</span></div>
+    <figcaption class="mono"><span>imagination</span><span>réalité</span></figcaption>
+  </figure>
+</section>
+
+<!-- ============ PROBLEME ============ -->
+<section class="sec" id="probleme">
+  <div class="sec-head">
+    <p class="num mono">01 — Le problème</p>
+    <h2>Une idée d'aménagement, <em>huit onglets ouverts.</em></h2>
+    <p>Inspiration sur Pinterest, couleurs devinées, meubles comparés un par un, magasins cherchés sur une carte, artisans trouvés par le bouche-à-oreille, budget dans un tableur… Sans expérience, on s'y perd.</p>
+  </div>
+  <div class="chaos" id="chaos">
+    <div class="tab-card" style="--x:2%;--y:6%;--r:-6deg"><b>Pinterest</b><span>« salon beige cosy »</span></div>
+    <div class="tab-card" style="--x:30%;--y:0%;--r:4deg"><b>Instagram</b><span>avant / après enregistrés</span></div>
+    <div class="tab-card" style="--x:62%;--y:8%;--r:-3deg"><b>Notes</b><span>« mesurer le mur du fond ?? »</span></div>
+    <div class="tab-card" style="--x:6%;--y:44%;--r:5deg"><b>Google Maps</b><span>« magasin peinture près de moi »</span></div>
+    <div class="tab-card" style="--x:36%;--y:38%;--r:-4deg"><b>Tableur</b><span>budget : ??? DT</span></div>
+    <div class="tab-card" style="--x:66%;--y:46%;--r:7deg"><b>Site d'un magasin</b><span>stock « à vérifier en boutique »</span></div>
+    <div class="tab-card" style="--x:16%;--y:74%;--r:-2deg"><b>WhatsApp</b><span>« tu connais un électricien ? »</span></div>
+    <div class="tab-card" style="--x:52%;--y:76%;--r:3deg"><b>Comparateur</b><span>3 prix, 3 références différentes</span></div>
+    <div class="one-window" aria-hidden="true">
+      <div class="ow-bar"><i></i><i></i><i></i><span class="mono">formora.app</span></div>
+      <ol class="mono"><li>Choisir l'espace</li><li>Décrire</li><li>Imaginer</li><li>Valider</li><li>Visualiser</li><li>Préparer</li></ol>
+    </div>
+  </div>
+  <div class="chaos-ctl"><button class="btn btn-ink" id="tidy">Tout ranger dans FORMORA</button></div>
+
+  <div class="aud">
+    <article><p class="mono">A · Particuliers</p><h3>Maison, appartement</h3><p>Aménager, rénover une pièce, optimiser un petit espace, changer de déco sans savoir par où commencer.</p></article>
+    <article><p class="mono">B · Professionnels</p><h3>Café, boutique, bureau</h3><p>Créer une identité cohérente avec la marque, penser le flux des clients, la capacité et les équipements.</p></article>
+    <article><p class="mono">C · Événements</p><h3>Mariage, anniversaire, séminaire</h3><p>Un espace temporaire : ambiance, location de mobilier, décor et prestataires dans la bonne ville.</p></article>
+  </div>
+</section>
+
+<!-- ============ DEMO ============ -->
+<section class="sec sec-demo" id="demo">
+  <div class="sec-head">
+    <p class="num mono">02 — Démo interactive</p>
+    <h2>De l'idée au <em>dossier de réalisation.</em></h2>
+    <p>Prototype simulé dans le navigateur : les réponses de l'IA, les images et les magasins sont générés par des règles de démonstration, sans serveur. Cliquez vous-même, ou lancez le scénario de Salma (un salon à Sousse).</p>
+    <div class="demo-cta"><button class="btn btn-ink" id="autoplay">▶ Scénario : un salon à Sousse</button><button class="btn btn-line" id="restart">Recommencer</button></div>
+  </div>
+
+  <div class="app" id="app">
+    <div class="app-bar">
+      <span class="dots"><i></i><i></i><i></i></span>
+      <span class="app-title mono">FORMORA · nouveau projet</span>
+      <span class="app-save mono" id="appSave">brouillon</span>
+    </div>
+    <ol class="stepper mono" id="stepper">
+      <li data-s="0">Choisir</li><li data-s="1">Décrire</li><li data-s="2">Imaginer</li><li data-s="3">Valider</li><li data-s="4">Visualiser</li><li data-s="5">Préparer</li>
+    </ol>
+
+    <div class="agents" id="agents" aria-label="Agents IA">
+      <span data-a="orch">Orchestrateur</span><span data-a="ana">Analyste</span><span data-a="des">Design</span><span data-a="vis">Visualisation</span><span data-a="shop">Shopping</span><span data-a="pro">Professionnels</span><span data-a="ver">Vérification</span>
+      <p class="agent-line mono" id="agentLine">En attente : choisissez un type d'espace.</p>
+    </div>
+
+    <div class="app-body">
+      <!-- stage 0 -->
+      <div class="stage" data-stage="0">
+        <h3 class="st-title">Quel espace voulez-vous transformer&nbsp;?</h3>
+        <div class="spaces" id="spaces"></div>
+      </div>
+
+      <!-- stage 1 -->
+      <div class="stage" data-stage="1" hidden>
+        <div class="chat-wrap">
+          <div class="chat">
+            <div class="chat-log" id="chatLog" aria-live="polite"></div>
+            <div class="chips" id="chips"></div>
+            <form class="chat-in" id="chatForm" autocomplete="off">
+              <input id="chatInput" placeholder="Répondez librement… ex. « salon de 18 m² à Sousse, je garde mon canapé gris »" aria-label="Votre réponse">
+              <button class="btn btn-ink sm" type="submit">Envoyer</button>
+            </form>
+          </div>
+          <aside class="brief">
+            <p class="mono brief-h">Brief structuré <span id="briefCount">0/8</span></p>
+            <dl id="brief"></dl>
+            <p class="brief-note" id="briefNote"></p>
+          </aside>
+        </div>
+      </div>
+
+      <!-- stage 2+3 -->
+      <div class="stage" data-stage="2" hidden>
+        <div class="mood-head">
+          <div><p class="mono">Moodboard <span id="moodVer">v1</span></p><h3 class="st-title" id="moodTitle">—</h3><p id="moodDir" class="mood-dir"></p></div>
+          <div class="mood-act" id="moodAct">
+            <button class="btn btn-ink" id="approve">✓ J'approuve</button>
+            <button class="btn btn-line" id="modify">Modifier…</button>
+          </div>
+        </div>
+        <div class="modify" id="modifyBox" hidden>
+          <p>Qu'est-ce qui ne vous convient pas&nbsp;?</p>
+          <div class="chips" id="modChips"></div>
+        </div>
+        <div class="mood" id="mood"></div>
+      </div>
+
+      <!-- stage 4 -->
+      <div class="stage" data-stage="4" hidden>
+        <h3 class="st-title">Deux simulations du même espace. Laquelle vous ressemble&nbsp;?</h3>
+        <div class="sims" id="sims"></div>
+        <p class="disclaimer mono">Visualisations conceptuelles : elles ne remplacent ni un relevé de mesures, ni un plan d'architecte, ni une validation technique.</p>
+      </div>
+
+      <!-- stage 5 -->
+      <div class="stage" data-stage="5" hidden>
+        <div class="dossier-head">
+          <div><p class="mono">Dossier de réalisation</p><h3 class="st-title" id="dosTitle">—</h3></div>
+          <div class="budget" id="budget"></div>
+        </div>
+        <p class="demo-warn mono">⚠ Démo : les magasins et professionnels ci-dessous sont fictifs. Dans la vraie plateforme, chaque fiche provient d'une source consultable (site officiel, annuaire, partenaire) avec sa date de vérification.</p>
+        <div class="tabs" role="tablist" id="dosTabs">
+          <button role="tab" data-t="prod" aria-selected="true">Produits &amp; matériaux</button>
+          <button role="tab" data-t="buy">Where to Buy</button>
+          <button role="tab" data-t="pro">Find a Professional</button>
+          <button role="tab" data-t="sum">Dossier final</button>
+        </div>
+        <div class="tabpanel" id="tp-prod"></div>
+        <div class="tabpanel" id="tp-buy" hidden>
+          <div class="filters">
+            <label>Gouvernorat <select id="fGov"></select></label>
+            <label>Catégorie <select id="fCat"><option value="">Toutes</option></select></label>
+            <label>Distance max <input type="range" id="fDist" min="2" max="40" value="15"> <span id="fDistV" class="mono">15 km</span></label>
+          </div>
+          <div class="buy-grid"><div class="map" id="map"></div><div class="list" id="buyList"></div></div>
+        </div>
+        <div class="tabpanel" id="tp-pro" hidden><div class="list pro-list" id="proList"></div></div>
+        <div class="tabpanel" id="tp-sum" hidden><div id="summary"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7 ETAPES ============ -->
+<section class="sec" id="etapes">
+  <div class="sec-head">
+    <p class="num mono">03 — Le projet en 7 étapes</p>
+    <h2>Sept planches, <em>un seul projet.</em></h2>
+    <p>La méthode du chapitre 2 appliquée à FORMORA, présentée comme un jeu de plans d'architecte. Faites défiler horizontalement.</p>
+  </div>
+  <div class="sheets" id="sheets" tabindex="0" aria-label="Les 7 étapes">
+    <article class="sheet">
+      <div class="sh-body">
+        <h3>Problème → idée</h3>
+        <p><b>Problème :</b> aménager un espace demande de passer d'un outil à l'autre (inspiration, couleurs, prix, magasins, artisans, budget), surtout sans expérience.</p>
+        <p><b>Cible :</b> particuliers, cafés et restaurants, boutiques, bureaux, organisateurs d'événements.</p>
+        <p><b>Solution :</b> une plateforme IA qui transforme une idée vague en projet structuré, visualisé et réalisable.</p>
+        <p><b>Nom :</b> FORMORA = FORM + AURA. <i>From imagination to reality.</i></p>
+      </div>
+      <footer class="cartouche mono"><span>FORMORA</span><span>Problème &amp; idée</span><span>Planche 01/07</span></footer>
+    </article>
+    <article class="sheet">
+      <div class="sh-body">
+        <h3>3 fonctionnalités + originalité</h3>
+        <ol class="feat">
+          <li><b>Assistant conversationnel</b> : questions une par une, adaptées au type d'espace, avec mémoire du contexte.</li>
+          <li><b>Moodboard puis deux simulations</b> : validation humaine, boucle de modifications, choix entre A et B.</li>
+          <li><b>Dossier de réalisation</b> : produits, « Where to Buy » et « Find a Professional » filtrés par gouvernorat.</li>
+        </ol>
+        <p class="orig"><b>Originalité :</b> FORMORA relie l'image générée au monde réel (vrais fournisseurs, vrais métiers, zone du projet), avec un statut de fiabilité sur chaque information.</p>
+      </div>
+      <footer class="cartouche mono"><span>FORMORA</span><span>Fonctionnalités</span><span>Planche 02/07</span></footer>
+    </article>
+    <article class="sheet">
+      <div class="sh-body">
+        <h3>Approche IA : Combinaison</h3>
+        <p><b>Multi-agents + RAG + génération d'images.</b></p>
+        <p>Un seul agent ferait tout moins bien : la conversation, le design, la recherche de magasins et la vérification des sources sont des métiers différents. Six agents spécialisés coordonnés par un orchestrateur.</p>
+        <p>Le <b>RAG</b> évite d'inventer : les fiches produits, magasins et artisans sont lues dans des catalogues et annuaires avant que l'IA réponde.</p>
+        <p>La <b>génération d'images</b> produit moodboards et simulations à partir du brief validé.</p>
+      </div>
+      <footer class="cartouche mono"><span>FORMORA</span><span>Approche IA</span><span>Planche 03/07</span></footer>
+    </article>
+    <article class="sheet">
+      <div class="sh-body">
+        <h3>Données, connaissances, outils</h3>
+        <p><b>Entrées :</b> type d'espace, réponses, dimensions, budget, photos éventuelles, meubles conservés, localisation.</p>
+        <p><b>Base de connaissances (RAG) :</b> catalogues fournisseurs, fiches techniques, annuaires professionnels, données partenaires, guides de style.</p>
+        <p><b>Outils :</b> LLM conversationnel, générateur d'images, recherche web, cartographie, base de données projets, export PDF.</p>
+        <p><b>Statuts :</b> vérifié récemment · publié non reconfirmé · estimation · indisponible.</p>
+      </div>
+      <footer class="cartouche mono"><span>FORMORA</span><span>Données &amp; outils</span><span>Planche 04/07</span></footer>
+    </article>
+    <article class="sheet">
+      <div class="sh-body">
+        <h3>Workflow</h3>
+        <ol class="flow mono"><li>Choix de l'espace</li><li>Conversation → brief (Analyste)</li><li>Moodboard (Design)</li><li>Validation ↺ modifications</li><li>2 simulations (Visualisation)</li><li>Choix A / B</li><li>Produits + magasins (Shopping, RAG)</li><li>Métiers + artisans (Professionnels)</li><li>Contrôle des sources (Vérification)</li><li>Dossier final</li></ol>
+        <p><a class="lnk" href="#architecture">Voir le schéma complet ↓</a></p>
+      </div>
+      <footer class="cartouche mono"><span>FORMORA</span><span>Workflow</span><span>Planche 05/07</span></footer>
+    </article>
+    <article class="sheet">
+      <div class="sh-body">
+        <h3>Scénario concret</h3>
+        <p>Salma vient d'acheter un appartement à <b>Sousse</b>. Elle veut aménager son salon de 18 m², budget 6 000 DT, et garder son canapé gris.</p>
+        <p>L'assistant ne repose pas les questions déjà répondues, note le petit espace, propose un moodboard méditerranéen. Salma le veut « plus chaleureux » → v2 validée.</p>
+        <p>Elle choisit la simulation B. FORMORA liste peinture, luminaires, rideaux, tapis, table basse, en excluant le canapé, puis propose des magasins à Sousse et Monastir et trois métiers : peintre, électricien, menuisier.</p>
+      </div>
+      <footer class="cartouche mono"><span>FORMORA</span><span>Scénario</span><span>Planche 06/07</span></footer>
+    </article>
+    <article class="sheet">
+      <div class="sh-body">
+        <h3>Contraintes &amp; éthique</h3>
+        <ul class="eth">
+          <li>Ne jamais inventer un magasin, une adresse, un prix, un avis ou un partenariat.</li>
+          <li>Afficher la source et la date de chaque information.</li>
+          <li>Artisans mobiles : zone d'intervention, jamais d'adresse privée.</li>
+          <li>Simulations = inspiration, pas plan technique.</li>
+          <li>Données et photos : minimisées, sécurisées, supprimables.</li>
+          <li>Contenu sponsorisé toujours signalé.</li>
+        </ul>
+      </div>
+      <footer class="cartouche mono"><span>FORMORA</span><span>Contraintes &amp; éthique</span><span>Planche 07/07</span></footer>
+    </article>
+  </div>
+  <div class="sheets-nav"><button class="btn btn-line sm" data-dir="-1" aria-label="Planche précédente">←</button><span class="mono" id="sheetPos">01 / 07</span><button class="btn btn-line sm" data-dir="1" aria-label="Planche suivante">→</button></div>
+</section>
+
+<!-- ============ ARCHITECTURE ============ -->
+<section class="sec sec-blue" id="architecture">
+  <div class="sec-head">
+    <p class="num mono">04 — Architecture intelligente</p>
+    <h2>Six agents, un orchestrateur, <em>une base de sources.</em></h2>
+    <p>L'orchestrateur garde le contexte et ne passe à l'étape suivante que lorsque la précédente est terminée et validée par l'utilisateur.</p>
+  </div>
+  <div class="blueprint">
+    <svg viewBox="0 0 1000 560" role="img" aria-label="Schéma du workflow FORMORA">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker>
+        <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.08)"/></pattern>
+      </defs>
+      <rect width="1000" height="560" fill="url(#grid)"/>
+      <g class="bp-box"><rect x="20" y="240" width="140" height="80"/><text x="90" y="272">Utilisateur</text><text x="90" y="294" class="sm">espace · réponses</text><text x="90" y="310" class="sm">budget · ville</text></g>
+      <g class="bp-box main"><rect x="380" y="20" width="240" height="64"/><text x="500" y="50">Orchestrateur</text><text x="500" y="70" class="sm">contexte · ordre · validations</text></g>
+      <g class="bp-box"><rect x="210" y="150" width="150" height="64"/><text x="285" y="178">Analyste</text><text x="285" y="198" class="sm">réponses → brief</text></g>
+      <g class="bp-box"><rect x="425" y="150" width="150" height="64"/><text x="500" y="178">Design</text><text x="500" y="198" class="sm">moodboard</text></g>
+      <g class="bp-box"><rect x="640" y="150" width="150" height="64"/><text x="715" y="178">Visualisation</text><text x="715" y="198" class="sm">simulations A / B</text></g>
+      <g class="bp-box"><rect x="425" y="330" width="150" height="64"/><text x="500" y="358">Shopping</text><text x="500" y="378" class="sm">produits · magasins</text></g>
+      <g class="bp-box"><rect x="640" y="330" width="150" height="64"/><text x="715" y="358">Professionnels</text><text x="715" y="378" class="sm">métiers · artisans</text></g>
+      <g class="bp-box ver"><rect x="840" y="240" width="140" height="80"/><text x="910" y="272">Vérification</text><text x="910" y="294" class="sm">sources · dates</text><text x="910" y="310" class="sm">prix · liens</text></g>
+      <g class="bp-db"><ellipse cx="575" cy="470" rx="150" ry="18"/><path d="M425 470v52a150 18 0 0 0 300 0v-52"/><text x="575" y="505">Base RAG</text><text x="575" y="525" class="sm">catalogues · annuaires · partenaires · cartes</text></g>
+      <g class="bp-human"><circle cx="500" cy="262" r="30"/><text x="500" y="258" class="sm">validation</text><text x="500" y="272" class="sm">humaine</text></g>
+      <g class="bp-ln">
+        <path d="M160 280H200V182H210" marker-end="url(#ar)"/>
+        <path d="M360 182H425" marker-end="url(#ar)"/>
+        <path d="M575 182H640" marker-end="url(#ar)"/>
+        <path d="M500 214V232" marker-end="url(#ar)"/>
+        <path d="M530 262H600Q620 262 620 236V214" class="dash" marker-end="url(#ar)"/>
+        <path d="M470 262H455Q440 262 440 236V214" class="dash" marker-end="url(#ar)"/>
+        <path d="M715 214V330" marker-end="url(#ar)"/>
+        <path d="M575 362H640" marker-end="url(#ar)"/>
+        <path d="M500 394V452" class="dash" marker-end="url(#ar)" />
+        <path d="M715 394V430Q715 452 690 455" class="dash" marker-end="url(#ar)"/>
+        <path d="M790 362H815Q840 362 840 330V320" marker-end="url(#ar)"/>
+        <path d="M910 240V60Q910 52 900 52H620" marker-end="url(#ar)"/>
+        <path d="M380 52H90V240" class="dash" marker-end="url(#ar)"/>
+      </g>
+      <text x="236" y="44" class="lbl">dossier final</text>
+      <text x="606" y="250" class="lbl">« modifier »</text>
+      <text x="360" y="250" class="lbl">« approuver »</text>
+    </svg>
+  </div>
+  <div class="arch-cards">
+    <article><p class="mono">RAG</p><p>Avant de répondre, l'agent Shopping lit les catalogues et fiches techniques ; l'agent Professionnels consulte les annuaires. Pas de mémoire « au hasard » : une source, une date.</p></article>
+    <article><p class="mono">Génération d'images</p><p>Les simulations respectent dimensions, palette validée, budget et meubles conservés. Deux versions : A fidèle au moodboard, B avec une variation créative.</p></article>
+    <article><p class="mono">Format</p><p>Site public (SEO, guides) + application web responsive + PWA installable. Applications natives plus tard, si la demande le confirme.</p></article>
+  </div>
+</section>
+
+<!-- ============ MARKETING ============ -->
+<section class="sec" id="marketing">
+  <div class="sec-head">
+    <p class="num mono">05 — Stratégie digitale</p>
+    <h2>Simple, personnalisé, <em>et ça fait gagner du temps.</em></h2>
+    <p>Le message : FORMORA ne s'arrête pas à la belle image, elle accompagne jusqu'aux prochaines actions.</p>
+  </div>
+  <div class="mk">
+    <div class="funnel" id="funnel">
+      <div style="--w:100%"><b>Awareness</b><span>avant/après Instagram, Reels de transformations, Pinterest</span><em>portée, impressions</em></div>
+      <div style="--w:88%"><b>Consideration</b><span>guides SEO « aménager un café en Tunisie », exemples de dossiers</span><em>trafic organique, CTR</em></div>
+      <div style="--w:76%"><b>Conversion</b><span>« Décrivez votre espace » en page d'accueil, Google Ads à forte intention</span><em>inscriptions, conversations</em></div>
+      <div style="--w:64%"><b>Activation</b><span>premier moodboard en moins de 5 minutes</span><em>moodboards validés</em></div>
+      <div style="--w:52%"><b>Action</b><span>clic magasin, demande de devis</span><em>clics fournisseurs, devis</em></div>
+      <div style="--w:42%"><b>Retention</b><span>nouveau projet, rappel des étapes</span><em>taux de retour</em></div>
+      <div style="--w:34%"><b>Referral</b><span>« partagez votre transformation »</span><em>partages</em></div>
+    </div>
+    <div class="mk-side">
+      <article><p class="mono">Canaux</p><ul class="chan"><li><b>Instagram</b> moodboards, avant/après</li><li><b>TikTok</b> transformations, démo de l'assistant</li><li><b>Pinterest</b> palettes, styles</li><li><b>Facebook</b> communautés locales, campagnes ciblées</li><li><b>Google / Meta Ads</b> + retargeting des projets non terminés</li></ul></article>
+      <article><p class="mono">SEO &amp; GEO</p><p class="kw"><span>aménagement intérieur Tunisie</span><span>décoration maison Tunisie</span><span>aménagement restaurant</span><span>décoration boutique</span><span>matériaux de construction Tunisie</span><span>artisan près de moi</span><span>architecte d'intérieur Tunisie</span></p><p class="small">Données Schema.org, FAQ, pages locales utiles, contenus factuels et sourcés que les moteurs génératifs peuvent citer.</p></article>
+      <article><p class="mono">Modèle économique (à tester)</p><p class="small">Freemium limité · Premium (plus de générations) · offres pros · partenariats fournisseurs déclarés · visibilité sponsorisée toujours signalée.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ETHIQUE ============ -->
+<section class="sec sec-ink" id="ethique">
+  <div class="sec-head">
+    <p class="num mono">06 — Confiance</p>
+    <h2>Ce que FORMORA <em>ne fera jamais.</em></h2>
+  </div>
+  <div class="never">
+    <p>Inventer un magasin</p><p>Fabriquer une adresse ou un numéro</p><p>Présenter une estimation comme un prix officiel</p><p>Garantir un stock non confirmé</p><p>Créer un faux avis client</p><p>Dire qu'un artisan est partenaire sans accord</p><p>Afficher l'adresse privée d'un artisan</p><p>Faire passer une simulation pour un plan technique</p>
+  </div>
+  <div class="limits">
+    <article><b>Défis</b><p>Données fiables sur les magasins et artisans, actualisation des prix et stocks, cohérence image / produits disponibles, coût des générations IA.</p></article>
+    <article><b>Réponses</b><p>Statuts de fiabilité visibles, sources datées, confirmation fournisseur, limite de générations par projet, partenaires qui confirment eux-mêmes leurs fiches.</p></article>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="mark big"><span class="mk-form">FORM</span><span class="mk-aura">ORA</span></div>
+  <p>Projet réalisé par <b>Yosr Barhoumi</b> · Marketing Digital · ESSECT 2026</p>
+  <p class="mono small">Prototype de démonstration : aucune donnée n'est envoyée, les fiches magasins et artisans sont fictives.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

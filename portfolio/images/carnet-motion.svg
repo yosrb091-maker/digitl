@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Affiche du carnet en mouvement">
+  <rect width="960" height="540" fill="#5F0032"/>
+  <g fill="none" stroke="#EAA2E5" stroke-width="2">
+    <path d="M235 540V312a245 245 0 0 1 490 0v228"/>
+    <path d="M257 540V312a223 223 0 0 1 446 0v228"/>
+    <path d="M279 540V312a201 201 0 0 1 402 0v228"/>
+    <path d="M301 540V312a179 179 0 0 1 358 0v228"/>
+    <path d="M323 540V312a157 157 0 0 1 314 0v228"/>
+    <path d="M345 540V312a135 135 0 0 1 270 0v228"/>
+  </g>
+  <path d="M480 199c3 70 40 108 111 111-71 3-108 40-111 111-3-71-40-108-111-111 71-3 108-41 111-111Z" fill="#E8F9A2"/>
+  <path d="M38 37h884v466H38Z" fill="none" stroke="#EFEFEF" stroke-opacity=".45"/>
+  <text x="65" y="81" font-family="sans-serif" font-size="16" letter-spacing="5" fill="#EFEFEF">YB / LE CARNET EN MOUVEMENT</text>
+</svg>
