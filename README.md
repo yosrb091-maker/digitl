@@ -8,7 +8,6 @@ Ce dépôt réunit mon portfolio et mon projet de Marketing Digital : **FORMORA*
 |---|---|
 | Portfolio | https://yosr-barhoumi.vercel.app |
 | FORMORA (site + démo interactive) | https://formora-tn.vercel.app |
-| YGO | https://ygo-three.vercel.app |
 
 ## FORMORA · From imagination to reality
 
